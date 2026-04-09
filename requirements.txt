@@ -1,0 +1,6 @@
+streamlit
+redis
+pymongo
+neo4j
+requests
+pyvis
