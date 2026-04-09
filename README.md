@@ -37,7 +37,7 @@ You must have the following databases and services installed and running locally
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/misinfo-backtrack-engine.git
+https://github.com/harshawardhan-u/Misinformation-Spread-Backtrack-Engine.git
 cd misinfo-backtrack-engine
 ```
 
