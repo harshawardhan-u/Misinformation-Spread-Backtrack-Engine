@@ -38,14 +38,13 @@ You must have the following databases and services installed and running locally
 ### 1. Clone the repository
 ```bash
 https://github.com/harshawardhan-u/Misinformation-Spread-Backtrack-Engine.git
-cd misinfo-backtrack-engine
+cd Misinformation-Spread-Backtrack-Engine
 ```
 
 ### 2. Install Python Dependencies
 ```bash
 pip install -r requirements.txt
 ```
-*(Make sure your `requirements.txt` includes: `streamlit`, `redis`, `pymongo`, `neo4j`, `requests`, `pyvis`)*
 
 ### 3. Configure Database Credentials
 Open `app.py` and update the Neo4j authentication details to match your local instance:
