@@ -82,6 +82,3 @@ streamlit run app.py
 ## 🧠 Methodology & Novelty
 
 Unlike traditional classification pipelines, this engine contextualizes the threat within a simulated spatial graph. It moves beyond passive detection by actively severing transmission lines (`MATCH (n)-[r:RETWEETED]->(p) DELETE r`) and logging forensic evidence without ever relying on external cloud APIs.
-
-## 📜 License
-Distributed under the MIT License. See `LICENSE` for more information.
